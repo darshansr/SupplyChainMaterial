@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "name": "Material A",
+        "description": "This is a description for Material A",
+        "quantity": 100,
+        "location": "Amsterdam"
+    },
+    {
+        "id": 2,
+        "name": "Material B",
+        "description": "This is a description for Material B",
+        "quantity": 200,
+        "location": "Rotterdam"
+    },
+    {
+        "id": 3,
+        "name": "Material C",
+        "description": "This is a description for Material C",
+        "quantity": 300,
+        "location": "The Hague"
+    },
+    {
+        "id": 4,
+        "name": "Material D",
+        "description": "This is a description for Material D",
+        "quantity": 400,
+        "location": "Utrecht"
+    },
+    {
+        "id": 5,
+        "name": "Material E",
+        "description": "This is a description for Material E",
+        "quantity": 500,
+        "location": "Eindhoven"
+    }
+]

@@ -1,0 +1,17 @@
+# Use official Node.js image for building
+FROM node:18 AS builder
+
+WORKDIR /usr/src/app
+
+# Copy package.json and install dependencies
+COPY package.json package-lock.json ./
+RUN npm install
+
+# Copy project files and build the Next.js app
+COPY . .
+RUN npm run build
+
+# Expose the port Next.js runs on
+EXPOSE 3000
+
+CMD ["npm", "run", "start"]

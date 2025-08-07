@@ -1,0 +1,62 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.log
+logs/
+*.log
+
+# Environment variables
+.env
+.env.test
+.env.production
+.env.local
+
+# Binaries
+dist/
+build/
+out/
+
+# Editor and OS-specific files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Coverage directory
+coverage/
+.nyc_output/
+
+# Cache files
+.cache/
+.next/
+.nuxt/
+.svelte-kit/
+expo/
+.expo-shared/
+
+# TypeScript
+*.tsbuildinfo
+
+# Misc
+*.lock
+config_old/
+mocks/
